@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS audits (id TEXT PRIMARY KEY, created_at TEXT NOT NULL, pseudo TEXT, audit TEXT, report TEXT NOT NULL);

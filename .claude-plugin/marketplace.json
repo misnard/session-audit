@@ -1,0 +1,14 @@
+{
+  "name": "session-audit",
+  "owner": {
+    "name": "misnard"
+  },
+  "plugins": [
+    {
+      "name": "session-audit",
+      "source": "./",
+      "description": "Audit des frictions dans les sessions Claude Code et inventaire du setup."
+    }
+  ],
+  "description": "Audit des frictions Claude Code et des anti-patterns de setup, avec collecte privée."
+}

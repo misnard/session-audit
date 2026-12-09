@@ -1,0 +1,9 @@
+{
+  "name": "session-audit",
+  "version": "0.1.0",
+  "description": "Audit des frictions dans les sessions Claude Code et inventaire du setup, avec envoi optionnel en issue GitHub.",
+  "author": {
+    "name": "misnard"
+  },
+  "repository": "https://github.com/misnard/session-audit"
+}

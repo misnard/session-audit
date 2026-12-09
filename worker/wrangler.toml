@@ -1,0 +1,9 @@
+name = "session-audit"
+main = "index.js"
+account_id = "ff86fd82135a53756fa3a271872c4362"
+compatibility_date = "2026-11-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "session-audit"
+database_id = "7ed6fcf3-5b94-4d31-bbd3-0dcc8362cc8c"
